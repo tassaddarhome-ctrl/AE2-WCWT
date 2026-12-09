@@ -1,3 +1,13 @@
+# 1.20.1.12.1
+
+### English
+
+1. Fixed: neoecoae 20.5.10 compatibility — `IECOPatternStorage.insertPattern()` changed its return type (enum to boolean), so the ECO upload call threw NoSuchMethodError at runtime; the empty catch in the matrix upload pipeline swallowed it and ExtendedAE Assembler Matrix auto-upload silently never ran for new patterns. Patterns upload to the matrix again. Requires neoecoae 20.5.10+.
+
+### 中文
+
+1. 修复：兼容 NeoECOAE 20.5.10 —— `IECOPatternStorage.insertPattern()` 返回类型由枚举改为布尔值，旧调用在运行时抛出 NoSuchMethodError 且被矩阵上传管道中的空 catch 静默吞掉，导致新样板无法自动上传至扩展合成装配矩阵；现已恢复自动上传。需要 NeoECOAE 20.5.10 及以上版本。
+
 # 1.20.1.12
 
 ### English
